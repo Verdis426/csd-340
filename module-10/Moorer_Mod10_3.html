@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<!--
+    Name: Verdis Moorer
+    Date: December 13, 2026
+    Assignment: Module 10.3 - JavaScript Part 2
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSD 340 Web Development with HTML and CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            text-align: center;
+            margin: 0;
+            color: #243447;
+        }
+
+        header {
+            background-color: #164e63;
+            color: white;
+            padding: 25px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .featured {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px #cccccc;
+        }
+
+        #mainImage {
+            width: 600px;
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 220px;
+            max-width: 100%;
+            border: 3px solid transparent;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            border-color: #164e63;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        figcaption {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #164e63;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: white;
+        }
+    </style>
+
+    <script>
+        // Updates the featured destination when an image is clicked.
+        function changeDestination(image, title, description) {
+            document.getElementById("mainImage").src = image;
+            document.getElementById("mainImage").alt = title;
+            document.getElementById("destinationTitle").textContent = title;
+            document.getElementById("description").textContent = description;
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Assignment 10.3: JavaScript - Part 2</h1>
+        <p>Explore Your Next Vacation Destination</p>
+    </header>
+
+    <main>
+
+        <section class="featured">
+            <h2 id="destinationTitle">Tropical Beach</h2>
+
+            <img id="mainImage"
+                 src="images/beach.svg"
+                 alt="Tropical Beach">
+
+            <p id="description">
+                Relax under the palm trees, enjoy the sunshine,
+                and listen to the peaceful ocean waves.
+            </p>
+        </section>
+
+        <h2>Choose Your Destination</h2>
+        <p>Click any image below to explore a different vacation.</p>
+
+        <section class="gallery">
+
+            <figure>
+                <img src="images/beach.svg"
+                     alt="Tropical Beach"
+                     onclick="changeDestination(
+                         'images/beach.svg',
+                         'Tropical Beach',
+                         'Relax under the palm trees, enjoy the sunshine, and listen to the peaceful ocean waves.'
+                     )">
+                <figcaption>Tropical Beach</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/mountains.svg"
+                     alt="Mountain Adventure"
+                     onclick="changeDestination(
+                         'images/mountains.svg',
+                         'Mountain Adventure',
+                         'Explore scenic hiking trails, breathe fresh mountain air, and enjoy beautiful views.'
+                     )">
+                <figcaption>Mountain Adventure</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/city.svg"
+                     alt="City Escape"
+                     onclick="changeDestination(
+                         'images/city.svg',
+                         'City Escape',
+                         'Experience exciting nightlife, explore new restaurants, and discover city attractions.'
+                     )">
+                <figcaption>City Escape</figcaption>
+            </figure>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by Verdis Moorer | CSD 340</p>
+        <a href="../index.html">Back to Landing Page</a>
+    </footer>
+
+</body>
+</html>
+

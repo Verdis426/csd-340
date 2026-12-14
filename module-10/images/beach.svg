@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="skyblue"/>
+  <circle cx="480" cy="80" r="45" fill="gold"/>
+  <rect y="200" width="600" height="120" fill="turquoise"/>
+  <rect y="320" width="600" height="80" fill="wheat"/>
+  <path d="M130 350 Q170 230 140 130" stroke="saddlebrown" stroke-width="20" fill="none"/>
+  <path d="M140 130 Q50 40 20 150 Q80 100 140 130
+           Q230 30 280 130 Q200 90 140 130
+           Q230 150 220 210 Q180 150 140 130"
+        fill="forestgreen"/>
+</svg>

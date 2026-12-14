@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="midnightblue"/>
+  <circle cx="490" cy="70" r="40" fill="lightyellow"/>
+  <rect x="40" y="180" width="100" height="220" fill="slategray"/>
+  <rect x="160" y="100" width="120" height="300" fill="steelblue"/>
+  <rect x="300" y="200" width="110" height="200" fill="gray"/>
+  <rect x="430" y="150" width="120" height="250" fill="darkslategray"/>
+  <g fill="gold">
+    <rect x="65" y="210" width="20" height="30"/>
+    <rect x="100" y="210" width="20" height="30"/>
+    <rect x="185" y="140" width="25" height="35"/>
+    <rect x="230" y="140" width="25" height="35"/>
+    <rect x="185" y="210" width="25" height="35"/>
+    <rect x="330" y="230" width="25" height="35"/>
+    <rect x="460" y="190" width="25" height="35"/>
+    <rect x="505" y="190" width="25" height="35"/>
+  </g>
+</svg>
